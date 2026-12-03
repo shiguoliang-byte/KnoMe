@@ -58,3 +58,9 @@ Thumbs.db
 
 # Notebooks
 .ipynb_checkpoints/
+
+# Local data / test artifacts / scratch
+data/
+tests/
+output/
+tmp/
